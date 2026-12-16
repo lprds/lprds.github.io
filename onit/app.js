@@ -30,7 +30,7 @@
   'use strict';
 
   const API = new URLSearchParams(location.search).get('api') ||
-    'https://jelaeunuqsqdekftrlup.supabase.co/functions/v1/api';
+    'https://uycuzgdntyuezqatmepo.supabase.co/functions/v1/onit-api';
 
   const KEY = {
     token: 'onit.v1.token',
